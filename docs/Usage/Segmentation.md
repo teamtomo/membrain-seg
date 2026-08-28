@@ -94,7 +94,7 @@ You can also compute the connected components [after you have segmented your tom
 
 **--connected-component-thres**: Threshold for connected components. Components smaller than this will be removed from the segmentation. [default: None]
 
-**--test-time-augmentation / --no-test-time-augmentation**: Should 8-fold test time augmentation be used? If activated (default), segmentations tendo be slightly better, but runtime is increased.
+**--test-time-augmentation / --no-test-time-augmentation**: Should 8-fold test time augmentation be used? If activated (default), segmentations tend to be slightly better, but runtime is increased.
 
 **--store-uncertainty-map / --no-store-uncertainty-map**: Should uncertainty map be output in addition to segmentations? [default: no-store-uncertainty-map]
 
@@ -126,7 +126,7 @@ membrain segment --tomogram-path <path-to-your-tomo> --ckpt-path <path-to-your-m
 
 This will rescale small patches of your tomogram internally to 10A, feed them into our network, and scale back to the original pixel size. That means, your output segmentation mask corresponds directly to your input tomogram.
 
-Note: MemBrain-seg automatically reads teh pixel size also from your tomogram header. That means, you only need to pass the `--in-pixel-size` flag if your header is corrupt, e.g. after processing in Cryo-CARE.
+Note: MemBrain-seg automatically reads the pixel size also from your tomogram header. That means, you only need to pass the `--in-pixel-size` flag if your header is corrupt, e.g. after processing in Cryo-CARE.
 
 ## Connected components
 If you have segmented your tomograms already, but would still like to extract the connected components of the segmentation, you don't need to re-do the segmentation, but can simply use the following command:
